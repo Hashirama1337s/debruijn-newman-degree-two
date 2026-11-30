@@ -241,7 +241,7 @@ Text and data: CC BY 4.0 ([LICENSE](LICENSE)). Code (all .gp, .py and .sh files)
 
 v1.0.1: adds Open doors and figures; no change to the certified results.
 
-Erratum (v1.0.2): the E_M grid of the tail check (bundle/AB/leadA/tail/tail_cert.py) ends at the float 1.2 = 1.19999999999999995559 < 6/5, leaving a sigma-slice of width about 4e-17 next to v_B outside the written E_M bound; its share is about 1e-17 of the main term against margins of at least 0.78, so Theorem 1 is unchanged (found in later work on the weight-2 case, [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve)).
+Erratum (November 2026): the E_M grid of the tail check (bundle/AB/leadA/tail/tail_cert.py) ends at the float 1.2 = 1.19999999999999995559 < 6/5, leaving a sigma-slice of width about 4e-17 next to v_B outside the written E_M bound; its share is about 1e-17 of the main term against margins of at least 0.78, so Theorem 1 is unchanged (found in later work on the weight-2 case, [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve)).
 
 ## Related projects
 
