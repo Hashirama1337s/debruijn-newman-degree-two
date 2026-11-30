@@ -21,7 +21,7 @@ The smallest setting at which every zero already sits on the line is called the 
 known that Λ ≥ 0, and classical theory gives Λ ≤ 1/2 for free. The generalised Riemann hypothesis for that L-function
 says Λ ≤ 0.
 
-![](brand/icon-picture.svg) **The idea in one picture.** Think of the function as a bumpy landscape, and of the dial as letting heat
+![Picture icon](brand/icon-picture.svg) **The idea in one picture.** Think of the function as a bumpy landscape, and of the dial as letting heat
 spread through it, so that the bumps flatten out. **Where the picture breaks.** The zeros live in the complex plane, a flat
 map of numbers with two coordinates, and "onto the line" means onto one straight line on that map. The smoothing is an
 exact mathematical operation (a heat flow), not a temperature.
@@ -37,6 +37,10 @@ new, then gives the first such bounds for the zeta functions of some number fiel
 and sextic ones rest on an unrefereed 2026 preprint). The gains over 1/2 are modest and
 **nothing here bears on the Riemann hypothesis itself**. The proofs were checked by independent AI reviewers, **not yet by
 a human expert**.
+
+![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 it reaches the line at 0.449938 for η(z)η(23z), and at 0.489938 for η(2z)η(22z)](figures/heat-dial-ceiling.svg)
+
+*The heat dial t runs left to right; the height is a proven ceiling on how far any zero can sit from the line (not where the zeros actually are). Grey dashed: the classical rule, which starts at distance 1 and reaches the line at t = 1/2. Blue, for the L-function of η(z)η(23z): follow the same rule to t = 0.38, where the ceiling is 0.4899; a computer proof shows there are no zeros between 0.374 and 0.4899, so the ceiling drops to 0.374; the same rule then reaches the line at t = 0.449938. Orange, for η(2z)η(22z): the same steps at t = 0.42, reaching the line at t = 0.489938. So the de Bruijn-Newman constant of each function is at most that value (it is at least 0). The proofs were checked by independent AI reviewers, not yet by a human expert, and nothing here bears on the Riemann hypothesis.*
 
 ## At a glance
 
@@ -83,11 +87,8 @@ numbers i and -i. For polynomials the heat dial is an exact rule; it turns x² -
 example), and in the same way it turns x² + 1 into x² + 1 - 2t. At t = 1/2 the two zeros meet at 0, and for larger t
 both are real. So for this toy Λ = 1/2 exactly. The lab uses it as a check that its program gives the right answer.
 
-For the real L-function the argument has two turns of the dial, with a computer proof in between.
-
-![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 it reaches the line at 0.449938 for η(z)η(23z), and at 0.489938 for η(2z)η(22z)](figures/heat-dial-ceiling.svg)
-
-*The heat dial t runs left to right; the height is a proven ceiling on how far any zero can sit from the line (not where the zeros actually are). Grey dashed: the classical rule, which starts at distance 1 and reaches the line at t = 1/2. Blue, for the L-function of η(z)η(23z): follow the same rule to t = 0.38, where the ceiling is 0.4899; a computer proof shows there are no zeros between 0.374 and 0.4899, so the ceiling drops to 0.374; the same rule then reaches the line at t = 0.449938. Orange, for η(2z)η(22z): the same steps at t = 0.42, reaching the line at t = 0.489938. So the de Bruijn-Newman constant of each function is at most that value (it is at least 0). The proofs were checked by independent AI reviewers, not yet by a human expert, and nothing here bears on the Riemann hypothesis.*
+For the real L-function the argument has two turns of the dial, with a computer proof in between (the picture under
+"In plain words" shows the same steps with the real numbers).
 
 ```mermaid
 flowchart LR
