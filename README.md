@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0.1
 
-**Read** [NOTE.md](NOTE.md) · **Re-run** [bundle/README.md](bundle/README.md) · **Check how far each claim is
+**Read** [NOTE.md](NOTE.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [bundle/README.md](bundle/README.md) · **Check how far each claim is
 checked** [bundle/STATUS.md](bundle/STATUS.md)
 
 ## In plain words
