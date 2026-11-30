@@ -225,7 +225,9 @@ itself.
   them, and we have not checked which steps carry over unchanged. *Status:* UNTESTED observation from this work (not
   attempted here). *Start here:* the level-23 walker and tail code in `bundle/AB/leadA/cert/` and `bundle/AB/leadA/tail/`,
   and the level-44 copies in `bundle/AB/leadA/p11/`, which show what changes from one form to another. *Ceiling:* explicit
-  bounds below 1/2 for Δ or for an elliptic-curve L-function, with certified open code.
+  bounds below 1/2 for Δ or for an elliptic-curve L-function, with certified open code. *Update (November 2026):* the curve
+  of conductor 11 is now done, Λ ≤ 0.449938, in [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve);
+  Δ and the other eta-products remain.
 
 ## How to cite
 
@@ -237,6 +239,8 @@ The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/z
 Text and data: CC BY 4.0 ([LICENSE](LICENSE)). Code (all .gp, .py and .sh files): MIT ([LICENSE-CODE](LICENSE-CODE)).
 
 v1.0.1: adds Open doors and figures; no change to the certified results.
+
+Erratum (v1.0.2): the E_M grid of the tail check (bundle/AB/leadA/tail/tail_cert.py) ends at the float 1.2 = 1.19999999999999995559 < 6/5, leaving a sigma-slice of width about 4e-17 next to v_B outside the written E_M bound; its share is about 1e-17 of the main term against margins of at least 0.78, so Theorem 1 is unchanged (found in later work on the weight-2 case, [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve)).
 
 ## Related projects
 

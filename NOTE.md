@@ -130,6 +130,7 @@ zeros of H_{0.38} in |Im z| ≤ √(1 − 0.76) = √6/5 = 0.4898979…
 - *Cross-checks.* At x = 13,000 the certified lower bound is log|H| ≥ −10203.86 against a certified log|H| of
   −10201.22; at x = 12,500, −9811.62 against −9808.41.
 - *Edges.* The tail's lower edge is the double 0.374 rounded down, and its top 0.49 exceeds √6/5 (0.49² = 0.2401 > 0.24).
+- *Erratum (v1.0.2).* The E_M grid of the tail check ends at the float 1.2 = 1.19999999999999995559 < 6/5, leaving a σ-slice of width about 4·10^{−17} next to v_B outside the written E_M bound; its share is about 10^{−17} of the main term against margins of at least 0.78, so Theorem 1 is unchanged (found in later work on the weight-2 case).
 
 **Step 3 (finite region).** H_{0.38} has no zeros in the closed rectangle [0, 12500] × [0.374, 0.50].
 - *Method.* A certified winding number of H_{0.38} around the boundary. H_t is evaluated by the trapezoid rule in u
@@ -390,7 +391,8 @@ What this note leaves open. None of it bears on the Riemann hypothesis itself.
 - **Other degree-2 forms.** Ramanujan's Δ, the elliptic curve 11a and other eta-products are natural next candidates for
   the method of §2 (not run; which steps carry over unchanged was not checked). *Status:* UNTESTED observation from this
   work (not attempted here). *Start here:* bundle `AB/leadA/cert/`, `AB/leadA/tail/`, `AB/leadA/p11/` (the level-44
-  adaptation). *Ceiling:* explicit bounds Λ < 1/2 for Δ or for an elliptic-curve L-function.
+  adaptation). *Ceiling:* explicit bounds Λ < 1/2 for Δ or for an elliptic-curve L-function. *Update (November 2026):* the
+  curve 11a is now done (Λ ≤ 0.449938; github.com/Hashirama1337s/debruijn-newman-elliptic-curve); Δ and the other eta-products remain.
 
 ## References (opened unless marked)
 - J. Borcea, P. Brändén, The Lee–Yang and Pólya–Schur programs. I. Linear operators preserving stability, Invent. Math.
