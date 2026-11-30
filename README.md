@@ -11,32 +11,37 @@ checked** [bundle/STATUS.md](bundle/STATUS.md)
 
 ## In plain words
 
-Number theorists study **L-functions**: functions built from whole numbers, the best known being the Riemann zeta
-function 1 + 1/2^s + 1/3^s + 1/4^s + ... . The places where such a function equals zero, its **zeros**, are where the
-famous questions live. The Riemann hypothesis, and its "generalised" version for other L-functions, are statements about
-where those zeros sit.
+**The big question.** Number theorists study **L-functions**, functions built from whole numbers such as the Riemann
+zeta function; the famous questions are about where they equal zero, their **zeros**. Each one has a **heat dial** t:
+turning it up smooths the function and herds the zeros onto one line. How far must the dial turn before every zero is on
+the line? That setting is called Λ, the de Bruijn-Newman constant. We bound it for two L-functions of **degree 2**, one
+family up from zeta, built from the **modular forms** η(z)η(23z) and η(2z)η(22z) (functions with a huge family of
+symmetries).
 
-Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line.
-The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is
-known that Λ ≥ 0, and classical theory gives Λ ≤ 1/2 for free. The generalised Riemann hypothesis for that L-function
-says Λ ≤ 0.
+**The picture.** A storm warning calls the fishing boats back to the harbour wall. A rule (de Bruijn, 1950) says how
+long the stragglers can take: the farther out the farthest boat might be, the longer the wait. Started from the outermost
+buoy, it promises every boat home by 1/2, the classical answer. Instead of waiting, we look once: partway through, a
+computer sails round an outer strip of sea watching one needle, the function's value, which would spin a full turn for
+every boat inside. It never does, and a written estimate covers the strip's endless far end. With the farthest boat now
+closer in, the countdown restarts shorter. **Where the picture breaks.** The boats are zeros on a flat map of numbers,
+the harbour wall is a straight line on that map, and the rule is a proven worst case, not any zero's course.
 
-![Picture icon](brand/icon-picture.svg) **The idea in one picture.** Think of the function as a bumpy landscape, and of the dial as letting heat
-spread through it, so that the bumps flatten out. **Where the picture breaks.** The zeros live in the complex plane, a flat
-map of numbers with two coordinates, and "onto the line" means onto one straight line on that map. The smoothing is an
-exact mathematical operation (a heat flow), not a temperature.
+**The surprise.** One look at one empty strip lowers the whole answer. The rule's modern form, and the proof that Λ is
+never below 0, are Dobner's. A known product rule (Lieb-Sokal 1981, Borcea-Brändén; nothing new claimed) then passes the
+gain on to the zeta functions of some **number fields**, number systems such as the fractions with √-23 added.
 
-Bounds below 1/2 were known only in "degree 1": the Riemann zeta function, and, since October 2026, another family of
-degree-1 L-functions (built from "real Dirichlet characters"; in a preprint). We proved **Λ ≤ 0.449938** for the degree-2
-L-function of the modular form η(z)η(23z), and Λ ≤ 0.489938 for that of η(2z)η(22z). A modular form is a function with
-a very large family of symmetries; η is a classical function named after Dedekind; and "degree" is one way
-mathematicians sort L-functions into families. We found no earlier bound below 1/2 in degree 2.
+**What was missing.** Bounds below 1/2 were known only in degree 1: for zeta, and since October 2026 for a family built
+from "real Dirichlet characters" (Freire et al., a preprint). As far as our dated search found (arXiv and Zenodo,
+30 October 2026), nobody had one in degree 2.
 
-A short product lemma, which is an application of known theorems (Lieb-Sokal 1981 and Borcea-Brändén) and claims nothing
-new, then gives the first such bounds for the zeta functions of some number fields (at our search floor; the quadratic
-and sextic ones rest on an unrefereed 2026 preprint). The gains over 1/2 are modest and
-**nothing here bears on the Riemann hypothesis itself**. The proofs were checked by independent AI reviewers, **not yet by
-a human expert**.
+**Where we are.** We prove **Λ ≤ 0.449938** for η(z)η(23z) and Λ ≤ 0.489938 for η(2z)η(22z), modest gains over 1/2,
+and, at our search floor, the first such bounds for some number fields (the quadratic and sextic ones rest on an unrefereed 2026 preprint).
+AI-reviewed, not yet by a human expert; full limits below. Nothing here bears on the Riemann hypothesis, the famous unsolved question about where zeta's zeros sit (its generalised form for these functions would say Λ ≤ 0).
+
+**Why it matters.** A finite computation plus a written estimate closes an endless region, one family up from zeta.
+
+**If you want to build on this.** Re-run the core check in about a minute: combining the 87 stored walks prints
+`HOLDS`, and deleting one piece makes it print `FAILED` (commands in "Reproduce and reuse").
 
 ![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 it reaches the line at 0.449938 for η(z)η(23z), and at 0.489938 for η(2z)η(22z)](figures/heat-dial-ceiling.svg)
 
