@@ -241,6 +241,7 @@ v1.0.1: adds Open doors and figures; no change to the certified results.
 ## Related projects
 
 - [ramanujan-septic-galois](https://github.com/Hashirama1337s/ramanujan-septic-galois): the blank pieces of a lost-notebook identity of Ramanujan, at every odd prime
+- [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve): the same method ported to weight 2, Λ ≤ 0.449938 for the L-function of the elliptic curve 11a
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
 
 ---
