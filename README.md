@@ -11,19 +11,47 @@ checked** [bundle/STATUS.md](bundle/STATUS.md)
 
 ## In plain words
 
-**The big question.** Number theorists study **L-functions**, built from whole numbers (the Riemann zeta function is one), and above all where they equal zero. Each one has a **heat dial**: turning it up smooths the function and herds its zeros onto one line. How far must the dial turn before every zero is on the line? We prove new upper limits for two L-functions of **degree 2**, one family up from zeta.
+**The question.** Number theorists study **L-functions**, built from whole numbers (the Riemann zeta function is one),
+and above all the points where they equal zero. Each one has a **heat dial**: turning it up smooths the function and
+herds its zeros onto one line. How far must the dial turn before every zero is on the line? That setting is called Λ.
+We prove upper limits for two L-functions of **degree 2**, one family up from zeta.
 
-**The picture.** A storm warning calls the fishing boats back to the harbour wall. A rule (de Bruijn, 1950) says how long the stragglers can take: the farther out the farthest boat might be, the longer the wait, and from the outermost buoy that means a dial setting of 1/2. Instead of waiting, we look once: partway through, a computer sails round an outer strip of sea watching a needle that would spin once for every boat inside. It never spins, and a written estimate covers the strip's endless far end. With the farthest boat now closer in, the countdown restarts shorter. **Where the picture breaks.** The boats are zeros on a flat map of numbers, the wall is a straight line on that map, and the rule is a proven worst case, not any zero's course.
+**The analogy.** A storm warning calls the fishing boats back to the harbour wall. A rule (de Bruijn, 1950) says how
+long the stragglers can take: the farther out the farthest boat might be, the longer the wait, growing with the square
+of that distance. From the outermost buoy, the rule says a dial setting of 1/2. Instead of waiting it out, we look
+once: partway through, at a dial setting of 0.38 (0.42 for the second function), a computer sails round an outer strip of sea watching a needle that
+would spin once for every boat inside. It never spins, and a written estimate covers the strip's endless far end. With
+the farthest boat now known to be closer in, the countdown restarts shorter. Where the picture breaks: the boats are
+zeros on a flat map of numbers, the wall is a straight line on that map, and the rule is a proven worst case, not any
+zero's actual course.
 
-**The surprise.** One look at one empty strip lowers the whole bound. The rule's modern form is Dobner's.
+**The surprise.** One look at one empty strip lowers the whole bound. At 0.38 the farthest a zero could be drops from
+0.4899 to 0.374, and the same rule then finishes at 0.38 + 0.374²/2 = 0.449938. The rule's modern form is Dobner's.
 
-**What was missing.** Bounds below 1/2 were known only in degree 1: for zeta and, since October 2026, one more family (in a preprint). As far as our dated search found (30 October 2026), nobody had one in degree 2.
+**What nobody knew.** Bounds below 1/2 were known only in degree 1: for zeta and, since October 2026, one more family
+(in a preprint). As far as our dated search found (arXiv and Zenodo, 30 October 2026), nobody had one in degree 2.
+That search is a floor, not a clearance.
 
-**Where we are.** The dial setting needed, called Λ, is at most **0.449938** for the L-function of η(z)η(23z), a modest gain over 1/2 (it is known that Λ ≥ 0, and the generalised Riemann hypothesis for this function would give Λ ≤ 0); a second function and, by a known product rule, some number systems get bounds too (see "At a glance"; some rest on an unrefereed preprint). AI-reviewed, not yet by a human expert; full limits below. Nothing here bears on the Riemann hypothesis, the famous unsolved question about where zeta's zeros sit.
+**Where we are.** For the L-function of the modular form η(z)η(23z) (a function with a very large family of
+symmetries), Λ is at most **0.449938**, `PROVED`; for a second one, η(2z)η(22z), at most 0.489938. A known product
+rule passes these on to some number systems, some only conditionally on an unrefereed preprint (see "At a glance").
+The proofs were reviewed by our own reviewers, not yet by a human expert. There is no sealed scorecard here; a fresh
+rebuild passed 15 of 15 checks by re-combining the 87 stored needle walks (it did not redo the walks, about 120 CPU
+hours). The misses are on record: the first run on the strip's far end `FAILED` on a code gap and was redone under a
+sealed amendment; a sealed prediction of the run time was missed (the run was faster); and one side run lost its
+output to a bug in the code that writes the results.
 
 **Why it matters.** A finite computation plus a written estimate closes an endless region.
 
-**If you want to build on this.** Re-run the core check in about a minute: combining the 87 stored walks prints `HOLDS`, and deleting one piece makes it print `FAILED` (commands in "Reproduce and reuse").
+**Magic-trick line.** A needle that never spins, plus one written estimate, empties an endless strip of sea and moves a
+classical worst case from 1/2 to 0.449938.
+
+**Ceiling line.** The gain over 1/2 is modest and far weaker than the degree-1 bounds; it is known that Λ ≥ 0, and the
+generalised Riemann hypothesis for this function (an unproved conjecture) would give Λ ≤ 0. Nothing here bears on the Riemann hypothesis, the
+famous unsolved question about where zeta's zeros sit.
+
+If you want to build on this, re-run the core check in about a minute: combining the 87 stored walks prints `HOLDS`,
+and deleting one piece makes it print `FAILED` (commands in "Reproduce and reuse").
 
 ![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 it reaches the line at 0.449938 for η(z)η(23z), and at 0.489938 for η(2z)η(22z)](figures/heat-dial-ceiling.svg)
 
