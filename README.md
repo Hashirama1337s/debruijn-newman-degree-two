@@ -262,6 +262,7 @@ Erratum (November 2026): the E_M grid of the tail check (bundle/AB/leadA/tail/ta
 
 - [ramanujan-septic-galois](https://github.com/Hashirama1337s/ramanujan-septic-galois): the blank pieces of a lost-notebook identity of Ramanujan, at every odd prime
 - [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve): the same method ported to weight 2, Λ ≤ 0.449938 for the L-function of the elliptic curve 11a
+- [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform): one bound for every holomorphic newform of trivial character, Λ_f ≤ 0.4921 (0.4817 for every elliptic curve).
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
 
 ---
