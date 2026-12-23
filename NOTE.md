@@ -367,7 +367,7 @@ propagate to C3 and C4.
   - Items with a single full review only: the tail lemma and the evaluator of Theorem 1(a); Theorem 1(b) (one review
     of a pipeline shared with (a)); Theorem P (one full review, plus an independent check of the identity and sign
     only; that review is recorded in the lab log, not as a separate report).
-  - The note itself (v1) had one hostile review; this v2 applies all of its blocking and recommended fixes.
+  - The note itself (v1) had one strict review; this v2 applies all of its blocking and recommended fixes.
 - **Independent checks.** Positive controls at low and high height with independently counted zeros; negative tests
   of the coverage combiner; exact-arithmetic application checks for Theorem P.
 - **Supplementary material.** Code, sealed predictions with hashes, run outputs and referee reports are in the
