@@ -2,6 +2,8 @@
 
 **For the L-function of the modular form η(z)η(23z) we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; nothing here bears on the Riemann hypothesis).**
 
+![A heat dial in degree two: How much warming lines up the zeros of one modular form? 0.449938, at most, where classical theory gives 1/2.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23794431](brand/doi.svg)](https://doi.org/10.5281/zenodo.23794431) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1
