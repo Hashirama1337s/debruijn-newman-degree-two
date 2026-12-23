@@ -1,6 +1,6 @@
 # A heat dial for zeros: proven bounds below 1/2 in degree two
 
-**For the L-function of the modular form η(z)η(23z) we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; nothing here bears on the Riemann hypothesis).**
+**How far must you turn a "heat dial" before every zero of a function lands on one line? For one L-function of degree 2 we prove 0.449938 is enough, where classical theory gives 1/2. Nothing here bears on the Riemann hypothesis.**
 
 ![A heat dial in degree two: How much warming lines up the zeros of one modular form? 0.449938, at most, where classical theory gives 1/2.](brand/header.svg)
 
@@ -12,6 +12,27 @@ Moki & Julio · 2026 · version 1.0.1
 checked** [bundle/STATUS.md](bundle/STATUS.md)
 
 ## In plain words
+
+**The question.** L-functions are built from whole numbers, and the big questions are about where they equal zero. Each one has a heat dial: turning it up smooths the function and herds its zeros onto one line. How far must it turn before all of them are there?
+
+**The analogy.** A storm warning calls the fishing boats back to the harbour wall. A rule from 1950 says how long the stragglers can take, judged from the farthest place a boat might be. We look once, partway through, at the outer strip of sea. If it is empty, the farthest boat is closer than feared, and the countdown gets shorter.
+
+**The surprise.** One look at one empty strip lowers the whole bound. It takes the farthest possible zero from 0.4899 to 0.374, and the old rule then finishes at 0.449938.
+
+**What nobody knew.** Bounds below 1/2 were known only for simpler functions, of degree 1. As far as our dated search found, nobody had one in degree 2.
+
+**Where we are.** Proved: at most 0.449938 for one function and 0.489938 for a second. A fresh rebuild passed 15 of 15 checks, using the stored computer runs. One early run failed and was redone, and that is on record. Not yet reviewed by a human expert.
+
+**Why it matters.** A finite computation and one written estimate together settle a region that never ends.
+
+**Magic-trick line.** One computer walk around a finite box, plus one written estimate, shows that an endless strip of sea is empty.
+
+**Ceiling line.** The gain over 1/2 is modest, and much weaker than what is known for degree 1.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** For the L-function of the modular form η(z)η(23z) we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; nothing here bears on the Riemann hypothesis).
 
 **The question.** Number theorists study **L-functions**, built from whole numbers (the Riemann zeta function is one),
 and above all the points where they equal zero. Each one has a **heat dial**: turning it up smooths the function and
@@ -51,6 +72,8 @@ classical worst case from 1/2 to 0.449938.
 **Ceiling line.** The gain over 1/2 is modest and far weaker than the degree-1 bounds; it is known that Λ ≥ 0, and the
 generalised Riemann hypothesis for this function (an unproved conjecture) would give Λ ≤ 0. Nothing here bears on the Riemann hypothesis, the
 famous unsolved question about where zeta's zeros sit.
+
+</details>
 
 If you want to build on this, re-run the core check in about a minute: combining the 87 stored walks prints `HOLDS`,
 and deleting one piece makes it print `FAILED` (commands in "Reproduce and reuse").
