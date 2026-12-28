@@ -70,8 +70,8 @@ output to a bug in the code that writes the results.
 classical worst case from 1/2 to 0.449938.
 
 **Ceiling line.** The gain over 1/2 is modest and far weaker than the degree-1 bounds; it is known that Λ ≥ 0, and the
-generalised Riemann hypothesis for this function (an unproved conjecture) would give Λ ≤ 0. Nothing here bears on the Riemann hypothesis, the
-famous unsolved question about where zeta's zeros sit.
+generalised Riemann hypothesis for this function (unproved when we published; see the note of 28 December 2026 below) would give Λ ≤ 0. Nothing here bears on the Riemann hypothesis, the
+famous question about where zeta's zeros sit.
 
 </details>
 
@@ -246,6 +246,24 @@ hours); and it stops with "cannot certify step" rather than guess, for example w
 - **Ball (interval) arithmetic** - computing with numbers that carry guaranteed error bars.
 - **Sealed prediction** - a pass/fail bar written down and hashed before the run.
 - **Search floor** - a dated search of named sources; not proof that nobody did it before.
+
+## People carrying these questions further
+
+With thanks. We have not re-run this work, and it is not a review of this repository. The exact versions we read are in a
+[dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-28.md)
+(28 December 2026, SHA-256 `a34a926bb072adc6bb7e65cc2794864c4a917d011ed4c583f75caf34f99d258f`).
+
+- **Sager611** ([riemann](https://github.com/Sager611/riemann), `COROLLARIES.md`) reports a lower dial setting that covers
+  every weight-one newform at once: 225/512 = 0.439453125, below both of our values. It rests on a zero-free half-plane by
+  Cureton and Thorner. The log also reports checking the product rule written out here (Theorem P, a known result that
+  follows from Lieb and Sokal), and uses it to get 0.2278 for the number field Q(√15), conditional on work not yet refereed. The project says that everything in it is
+  machine-generated and unreviewed by mathematicians.
+
+**Recent proofs that may settle both of our cases (note of 28 December 2026).** Baiying Liu
+([arXiv:2612.21460](https://arxiv.org/abs/2612.21460), read at abstract level) announces an alternative proof of the extended
+Riemann hypothesis for finite-order Hecke L-functions. Its arXiv page says the argument is inspired by an earlier proof by
+OpenAI and by Alpöge's construction; we have not read those for this note. Both of our functions are of that kind. If the proof stands, Λ ≤ 0 for both, and
+the two bounds in this repository are no longer needed. Theorem P does not depend on it.
 
 ## Open doors
 
