@@ -1,4 +1,4 @@
-# A heat dial for zeros: proven bounds below 1/2 in degree two
+# How much heat lines up the zeros? Proven bounds for two functions of degree two
 
 **How far must you turn a "heat dial" before every zero of a function lands on one line? For one L-function of degree 2 we prove 0.449938 is enough, where classical theory gives 1/2. Nothing here bears on the Riemann hypothesis.**
 
