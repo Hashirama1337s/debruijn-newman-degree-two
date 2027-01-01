@@ -2,7 +2,9 @@
 
 **How far must you turn a "heat dial" before every zero of a function lands on one line? For one L-function of degree 2 we prove 0.449938 is enough, where classical theory gives 1/2. Nothing here bears on the Riemann hypothesis.**
 
-![A heat dial in degree two: How much warming lines up the zeros of one modular form? 0.449938, at most, where classical theory gives 1/2.](brand/header.svg)
+<p align="center"><a href="https://hashirama1337s.github.io/projects/debruijn-newman-degree-two/"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/plate-dark.svg"><img src="brand/plate-light.svg" width="100%" alt="A wide braid of a blue cord and a red cord, twisting around each other from left to right and joined at both ends"></picture></a></p>
+
+<p align="center"><b>7,431 turns out, 7,431 turns back: nothing was inside.</b> The picture is drawn from this project's own numbers or equations. <a href="https://hashirama1337s.github.io/projects/debruijn-newman-degree-two/">Open it and move it yourself</a>.</p>
 
 [![DOI 10.5281/zenodo.23794431](brand/doi.svg)](https://doi.org/10.5281/zenodo.23794431) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
