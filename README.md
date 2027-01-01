@@ -249,9 +249,9 @@ hours); and it stops with "cannot certify step" rather than guess, for example w
 
 ## People carrying these questions further
 
-With thanks. We have not re-run this work, and it is not a review of this repository. The exact versions we read are in a
-[dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-28.md)
-(28 December 2026, SHA-256 `a34a926bb072adc6bb7e65cc2794864c4a917d011ed4c583f75caf34f99d258f`).
+With thanks. We have not re-run this work, and it is not a review of this repository. The exact versions we read are in dated records:
+[1 January 2027](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2027-01-01.md) (SHA-256 `61f950cd143c614ff9412d60aadfdf3da30921bd50d8dec6f70807cb2c6a54dd`) and
+[28 December 2026](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-28.md) (SHA-256 `b9a46294a82ef67dab0928e813809e2d9f7a69d479064dacbf25c9cbe467366d`).
 
 - **Sager611** ([riemann](https://github.com/Sager611/riemann), `COROLLARIES.md`) reports a lower dial setting that covers
   every weight-one newform at once: 225/512 = 0.439453125, below both of our values. It rests on a zero-free half-plane by
@@ -262,7 +262,7 @@ With thanks. We have not re-run this work, and it is not a review of this reposi
 **Recent proofs that may settle both of our cases (note of 28 December 2026).** Baiying Liu
 ([arXiv:2612.21460](https://arxiv.org/abs/2612.21460), read at abstract level) announces an alternative proof of the extended
 Riemann hypothesis for finite-order Hecke L-functions. Its arXiv page says the argument is inspired by an earlier proof by
-OpenAI and by Alpöge's construction; we have not read those for this note. Both of our functions are of that kind. If the proof stands, Λ ≤ 0 for both, and
+OpenAI and by Alpöge's construction. (Added 1 January 2027: OpenAI's release of 12 December 2026 states the result for every finite-order Hecke L-function, and Andrew V. Sutherland's page reports that its Lean files [passed every check there](https://math.mit.edu/~drew/erh/), and adds that whether the formal statements say what the papers claim is a separate question; we read its scope note and formal statement, not the paper, and Alpöge's work only through Sutherland's page.) Both of our functions are of that kind. If the proof stands, Λ ≤ 0 for both, and
 the two bounds in this repository are no longer needed. Theorem P does not depend on it.
 
 ## Open doors
@@ -285,8 +285,11 @@ itself.
   attempted here). *Start here:* the level-23 walker and tail code in `bundle/AB/leadA/cert/` and `bundle/AB/leadA/tail/`,
   and the level-44 copies in `bundle/AB/leadA/p11/`, which show what changes from one form to another. *Ceiling:* explicit
   bounds below 1/2 for Δ or for an elliptic-curve L-function, with certified open code. *Update (November 2026):* the curve
-  of conductor 11 is now done, Λ ≤ 0.449938, in [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve);
-  Δ and the other eta-products remain.
+  of conductor 11 is now done, Λ ≤ 0.449938, in [debruijn-newman-elliptic-curve](https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve).
+  *Update (1 January 2027):* Δ now has a bound below 1/2 too, Λ ≤ 0.49201, together with every newform of even weight and trivial
+  character, Λ ≤ 0.4921, in
+  [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform). That release uses a different method, with weaker
+  values. The winding-number method of this page has not been run on Δ or on the other eta-products.
 
 ## How to cite
 
