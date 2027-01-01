@@ -43,7 +43,7 @@ We prove upper limits for two L-functions of **degree 2**, one family up from ze
 long the stragglers can take: the farther out the farthest boat might be, the longer the wait, growing with the square
 of that distance. From the outermost buoy, the rule says a dial setting of 1/2. Instead of waiting it out, we look
 once: partway through, at a dial setting of 0.38 (0.42 for the second function), a computer sails round an outer strip of sea watching a needle that
-would spin once for every boat inside. It never spins, and a written estimate covers the strip's endless far end. With
+is left with one full turn for every boat inside. It turns thousands of times on the way and undoes every one, so no turn is left, and a written estimate covers the strip's endless far end. With
 the farthest boat now known to be closer in, the countdown restarts shorter. Where the picture breaks: the boats are
 zeros on a flat map of numbers, the wall is a straight line on that map, and the rule is a proven worst case, not any
 zero's actual course.
@@ -66,7 +66,7 @@ output to a bug in the code that writes the results.
 
 **Why it matters.** A finite computation plus a written estimate closes an endless region.
 
-**Magic-trick line.** A needle that never spins, plus one written estimate, empties an endless strip of sea and moves a
+**Magic-trick line.** A needle that ends with no turn left over, plus one written estimate, empties an endless strip of sea and moves a
 classical worst case from 1/2 to 0.449938.
 
 **Ceiling line.** The gain over 1/2 is modest and far weaker than the degree-1 bounds; it is known that Λ ≥ 0, and the
